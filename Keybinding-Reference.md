@@ -38,7 +38,7 @@ Key   | Action
 Key   | Action
 ----- | ------------------
 `<space>/` | grep + keyword
-`<space//` | grep + cursor on ord
+`<space>//` | grep + cursor on ord
 `-f` | File search
 `-fb` | File and Buffer search
 `-b` | Buffer search
@@ -47,3 +47,5 @@ Key   | Action
 `-*` | Find file from word under cursor
 `,gg` | Grep word under cursor
 `,gf` | Find file from word under cursor
+
+
