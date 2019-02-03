@@ -5,7 +5,7 @@ Key   | Action
 `,,` + `f` + [letter] | letter
 
 # Fugitive
-## `:G` - Git Status
+### `:G` - Git Status
 Key   | Action
 ----- | ------------------
 `a` | toggle line diff
