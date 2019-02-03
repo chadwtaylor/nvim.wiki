@@ -15,4 +15,13 @@ Key   | Action
 `u` | move to unstage
 `g?` | open help
 #### `:Gpush`
-### `:Gcommit`
+#### `:Gcommit`
+#### `:Gbrowse`
+
+
+# NERDTree
+Key   | Action
+----- | ------------------
+`-`+`e` | toggle
+`[buf]` `m` | open menu
+`[buf]` `I` | expose hidden files
