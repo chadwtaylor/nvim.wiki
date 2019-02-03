@@ -37,8 +37,10 @@ Key   | Action
 # Denite
 Key   | Action
 ----- | ------------------
+`<space>/` | grep + keyword
+`<space//` | grep + cursor on ord
 `-f` | File search
-`-fb` File and Buffer search
+`-fb` | File and Buffer search
 `-b` | Buffer search
 `-r` | Resume last window
 `-g` | Grep
