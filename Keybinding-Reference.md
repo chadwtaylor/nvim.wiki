@@ -9,11 +9,11 @@ Key   | Action
 #### `:G` - Git Status
 Key   | Action
 ----- | ------------------
-`a` | toggle line diff
-`cc` | git commit
-`s` | move to stage
-`u` | move to unstage
-`g?` | open help
+`[buf]` `a` | toggle line diff
+`[buf]` `cc` | git commit
+`[buf]` `s` | move to stage
+`[buf]` `u` | move to unstage
+`[buf]` `g?` | open help
 #### `:Gpush`
 #### `:Gcommit`
 #### `:Gbrowse`
@@ -25,3 +25,11 @@ Key   | Action
 `-`+`e` | toggle
 `[buf]` `m` | open menu
 `[buf]` `I` | expose hidden files
+
+# NERDCommenter
+Key   | Action
+----- | ------------------
+`,`+`c`+`<space>` | toggle
+`,`+`cb` | aligned
+`,`+`cc` | comment
+`,`+`cu` | uncomment
