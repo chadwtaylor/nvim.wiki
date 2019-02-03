@@ -6,7 +6,7 @@ Key   | Action
 
 
 # Fugitive
-### `:G` - Git Status
+#### `:G` - Git Status
 Key   | Action
 ----- | ------------------
 `a` | toggle line diff
@@ -14,5 +14,5 @@ Key   | Action
 `s` | move to stage
 `u` | move to unstage
 `g?` | open help
-### `:Gpush`
+#### `:Gpush`
 ### `:Gcommit`
