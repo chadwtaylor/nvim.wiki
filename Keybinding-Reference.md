@@ -1,8 +1,8 @@
 # Motion 
 Key   | Action
 ----- | ------------------
-`,,` + `w` | word
-`,,` + `f` + [letter] | letter
+`,,w` | word
+`,,f` + [letter] | letter
 
 
 # Fugitive
@@ -22,14 +22,26 @@ Key   | Action
 # NERDTree
 Key   | Action
 ----- | ------------------
-`-`+`e` | toggle
+`-e` | toggle
 `[buf]` `m` | open menu
 `[buf]` `I` | expose hidden files
 
 # NERDCommenter
 Key   | Action
 ----- | ------------------
-`,`+`c`+`<space>` | toggle
-`,`+`cb` | aligned
-`,`+`cc` | comment
-`,`+`cu` | uncomment
+`,c<space>` | toggle
+`,cb` | aligned
+`,cc` | comment
+`,cu` | uncomment
+
+# Denite
+Key   | Action
+----- | ------------------
+`-f` | File search
+`-fb` File and Buffer search
+`-b` | Buffer search
+`-r` | Resume last window
+`-g` | Grep
+`-*` | Find file from word under cursor
+`,gg` | Grep word under cursor
+`,gf` | Find file from word under cursor
