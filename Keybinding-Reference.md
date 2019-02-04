@@ -1,3 +1,9 @@
+# General Use 
+Key   | Action
+----- | ------------------
+`,<space>` | clear search highlights
+`,,f` + [letter] | letter
+
 # Motion 
 Key   | Action
 ----- | ------------------
